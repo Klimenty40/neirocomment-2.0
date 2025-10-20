@@ -1,0 +1,10 @@
+{
+  "limits": {"posts": 100, "top_comments_per_post": 3},
+  "tempo": {"X": 3, "Y_seconds": [25, 60], "Z_minutes": 15},
+  "kmeans_k": 8,
+  "emoji_whitelist": ["🔥", "💡", "✅", "😉", "✨"],
+  "stopwords": ["подписывайся", "жми ссылку", "только сегодня", "успей"],
+  "forbidden_topics": ["политика", "токсичность"],
+  "link_policy": "follow_up",
+  "watch_poll_seconds": 90
+}
